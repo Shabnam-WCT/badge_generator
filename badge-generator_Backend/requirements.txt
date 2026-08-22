@@ -1,0 +1,19 @@
+# Web API and UI
+fastapi
+python-multipart
+streamlit
+uvicorn[standard]
+
+# Image processing and rendering
+cairosvg
+numpy
+opencv-python
+Pillow
+pytesseract
+scipy
+
+# PDF processing
+PyMuPDF
+
+# Configuration
+python-dotenv
